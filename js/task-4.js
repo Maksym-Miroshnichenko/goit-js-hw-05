@@ -1,6 +1,6 @@
-getTotalBalanceByGender = (users, gender) => {
-return users.filter((client) => client.gender === gender)
-.reduce((acc, client) => {
+const getTotalBalanceByGender = (users, gender) => {
+  return users.filter((client) => client.gender === gender)
+  .reduce((acc, client) => {
     return acc + client.balance;
   },0) 
 }
